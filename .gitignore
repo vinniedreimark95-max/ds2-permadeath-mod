@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# DS2 specific profiles, backups and logs (keep the folders, ignore their contents)
+/backups/*
+!/backups/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/profiles/*
+!/profiles/.gitkeep
+
+# Ignore game saves and local temporary files
+*.sl2
+*.log
+.DS_Store
